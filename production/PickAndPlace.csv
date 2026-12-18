@@ -1,0 +1,6 @@
+﻿"Designator","Device","Footprint","Mid X","Mid Y","Ref X","Ref Y","Pad X","Pad Y","Pins","Layer","Rotation","SMD","Comment","Name"
+"ANT1","PCB_BusinessCard_25X48MM_NFC_ANTENNA_","25X48MM_NFC_ANTENNA","36.589mm","-19.558mm","36.449mm","-30.861mm","35.814mm","-17.272mm","2","T","0","No","PCB_BusinessCard_25X48MM_NFC_ANTENNA_","PCB_BusinessCard_25X48MM_NFC_ANTENNA_"
+"C1","CAP_0603","C0603","37.338mm","-8.763mm","37.338mm","-8.763mm","38.038mm","-8.763mm","2","T","180","Yes","220nF","220nF"
+"doomeyes","C2286","LED0603-RD","13.716mm","5.715mm","13.716mm","5.715mm","14.281mm","6.28mm","2","T","225","Yes","C2286","C2286"
+"LED2","KT-0603R","LED-SMD_L1.6-W0.8-R-RD","65.278mm","1.905mm","65.278mm","1.905mm","66.028mm","1.905mm","2","T","0","Yes","iron man eyes","iron man eyes"
+"U1","NT3H2111W0FHKH","XQFN-8_L1.6-W1.6-P0.50-BL_NT3H2111W0FHKH","37.338mm","-11.811mm","37.338mm","-11.811mm","36.688mm","-11.311mm","8","T","270","Yes","13.56MHz","13.56MHz"
